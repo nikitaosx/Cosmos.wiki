@@ -1,0 +1,4 @@
+Welcome to the Cosmos Gen2 documentation!
+
+Here are the pages:
+* [[Roadmap]]
