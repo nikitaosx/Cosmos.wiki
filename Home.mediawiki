@@ -1,4 +1,4 @@
-Welcome to the Cosmos Gen2 documentation!
+Here is what we want implemented in this version of Cosmos!
 
-Here are the pages:
-* [[Roadmap]]
+* USB support (EHCI/OHCI)
+* More plugs for more C# functions
